@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>local.perch</string>
+	<key>CFBundleName</key>
+	<string>Perch</string>
+	<key>CFBundleExecutable</key>
+	<string>Perch</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Perch shows your next event and this month on the island. It reads events and never changes them.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Perch shows when Bluetooth devices connect, and their battery level.</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Perch controls Apple Music and Spotify when macOS does not offer it another way.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+</dict>
+</plist>
